@@ -1,1 +1,8 @@
-Iris dataset target species
+Lab 13
+Dataset Titanic train.csv, source Kaggle Titanic competition.
+Target Survived. Features Pclass, Sex, Age, SibSp, Parch, Fare, Embarked.
+Missing Age and Embarked filled in pipeline. Sex and Embarked one hot encoded.
+Split test_size 0.2, random_state 42, stratify.
+Logistic Regression 0.8045, Decision Tree 0.8156, Random Forest 0.8156, SVM 0.8156.
+Best Decision Tree saved as model.pkl. Flask app loads model and predicts.
+Limitation old data, prediction is estimate not certain.
