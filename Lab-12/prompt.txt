@@ -1,0 +1,1 @@
+Make a Flask single page app for Iris dataset. Load model.pkl with joblib. Inputs sepal_length, sepal_width, petal_length, petal_width. Predict button, show prediction, error on invalid input.

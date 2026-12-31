@@ -1,0 +1,1 @@
+App loads model.pkl once, form values go to model.predict in same order. Prediction is estimate.
