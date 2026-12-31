@@ -1,0 +1,5 @@
+Dataset: Iris flowers
+Source: https://www.kaggle.com/datasets/uciml/iris
+Target: target (species)
+Features: sepal_length, sepal_width, petal_length, petal_width
+Rows 150, columns 5. No model trained in this lab.
